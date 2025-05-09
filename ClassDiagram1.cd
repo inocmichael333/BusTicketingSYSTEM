@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BusTicketingSYSTEM.Properties.Resources">
+    <Position X="11.25" Y="5.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAEAAAAAAAAABEAACgQCAEAAABAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.AddBusForm">
+    <Position X="7.75" Y="4" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAARAECiAAABEAQECABIAiAEAKgAAAAIAAAAAAAIA=</HashCode>
+      <FileName>AddBusForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.AdminClass">
+    <Position X="0.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAgAAAQAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA=</HashCode>
+      <FileName>AdminClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.AdminForm">
+    <Position X="9.5" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>MAAAAICQAiACDBECAACAEgACIAAAAAABAEIBHQhAJHA=</HashCode>
+      <FileName>AdminForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.CounterForm">
+    <Position X="11.25" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>IAQgAAAACCAAAEwAAADABAACAIEAABAAAAgCAQAAAAA=</HashCode>
+      <FileName>CounterForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.DashboardUControl">
+    <Position X="11.25" Y="3.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>qBAAAABAAyAAQBAgABSBAACCAABEAQIAgEAAAEAAACA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.DashboardUserControl">
+    <Position X="16.5" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>/7hnBFAEAikAgHkHAAXAxr2DAMw74P7vAAAAcf93AjA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.EditBusForm">
+    <Position X="13" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAARAASiAAAAEAYECABMAiBEAKAAAAAAAAAQAwAIA=</HashCode>
+      <FileName>EditBusForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.LoginForm">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AACIAARAACAAMBgAAAKQCgACoAQAAAAAAIDAQAQAAgI=</HashCode>
+      <FileName>LoginForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.ManageUControl">
+    <Position X="14.75" Y="0.5" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>ZwAAgEAgBCAMHgkAAAHQQgSCCJHAggAAQgAAIQBQAhI=</HashCode>
+      <FileName>ManageUControl.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.PaymentForm">
+    <Position X="9.5" Y="4.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAEAAIwICAAABkBAgKgIBACAAAAQAAgAACEDQIACAM=</HashCode>
+      <FileName>PaymentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.Program">
+    <Position X="16.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.TicketingSystem">
+    <Position X="2.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAACBDAgAAAAAAAAAAICAIAAAAAAAAAAAAAI=</HashCode>
+      <FileName>TicketingSystem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.UserForm">
+    <Position X="16.5" Y="2.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>IAAAIQAQACAADAgAAACAEAACAAAAAAABAEAAEQAAICA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.CustomerClass">
+    <Position X="2.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAAAAAAAAAAIAAAAAAASAAAAAAACAAAAAI=</HashCode>
+      <FileName>CustomerClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.CounterClass">
+    <Position X="4" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>CounterClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.ConductorClass">
+    <Position X="5.75" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAAAAAAQAYAAAAQCAAAAAAAAAAACQAAIA=</HashCode>
+      <FileName>ConductorClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BusTicketingSYSTEM.PaymentMethodForm">
+    <Position X="13" Y="5.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAACAAAACAAAAAAAoAAAEAgAAAAE=</HashCode>
+      <FileName>PaymentMethodForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
